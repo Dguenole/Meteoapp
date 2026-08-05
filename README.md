@@ -1,5 +1,10 @@
 # MeteoApp — Météo des régions du Sénégal
 
+![Android](https://img.shields.io/badge/Android-API%2024%2B-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Java](https://img.shields.io/badge/Java-8-007396?style=flat-square&logo=openjdk&logoColor=white)
+![Retrofit](https://img.shields.io/badge/Retrofit-2.9.0-48B983?style=flat-square&logo=square&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-KTS-02303A?style=flat-square&logo=gradle&logoColor=white)
+
 Application mobile Android affichant les prévisions météorologiques des régions du Sénégal. L'utilisateur parcourt la liste des régions, en sélectionne une, et consulte les températures et prévisions journalières associées.
 
 ---
